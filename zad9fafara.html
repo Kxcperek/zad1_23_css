@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<head>
+<meta charset="UTF-8">
+    <title>Fafara Z9_html</title>
+</head>
+<body style="font-family: Arial;">
+<h1>1. Składnia teoretyczna</h1>
+
+<table border="1"><tr>
+    <td>
+        (...)<br>
+        <.link rel="Stylesheet" type="text/css" href="style.css" /><br>
+        (...)
+    </td>
+</table>
+<h1>2.Gdzie wstawiany jest styl zewnętrzny, jaki znacznik jest za to odpowiedzialny oraz
+    ile razy może on występować w dokumencie, jako podłączenie stylu CSS?</h1><br>
+
+    Styl zewnętrzny wstawiany jest w sekcji <.head> dokumentu HTML za pomocą znacznika <.link>. Może on występować wielokrotnie, co pozwala na podłączenie wielu arkuszy stylów.<br>
+<h1>3.Jak jest najprostsza forma wstawiania stylu zewnętrznego → otoczony ramką (może
+    być tabela jedno komórkowa?</h1><br>
+    <table border="1"><tr>
+        <td>
+            <.link rel="stylesheet" href="style.css">
+        </td>
+    </tr></table>
+<h1>4.Ile arkuszy styli może być dołączanych do jednego dokumentu HTML oraz jaka zasad
+    musi być zachowana przy większej ilości dołączanych styli?</h1><br>
+    Liczba dołączonych arkuszy styli do jednego dokumentu HTML nie jest ograniczona, ale ważne jest zachowanie hierarchii – arkusze są odczytywane od góry do dołu, a późniejsze mogą nadpisywać wcześniejsze.<br>
+<h1>5.Co się dzieje w przypadku konfliktów? Przez konflikt rozumiemy, gdy te same style
+    są definiowane w różnych arkuszach styli podłączone do tego samego arkusza.</h1><br>
+    W przypadku konfliktów decyduje tzw. kaskadowość i specyficzność selektorów. Jeśli te same style są zdefiniowane w różnych arkuszach, przeglądarka wybiera te o wyższym priorytecie, np. styl wewnętrzny nadpisuje zewnętrzny, a !important ma najwyższy priorytet.<br>
+<h1>6.Jak są tworzone i edytowane pliki arkuszy z użyciem edytora tekstowego?</b><br>
+Tworzenie i edytowanie arkuszy stylów w edytorze tekstowym polega na zapisaniu pliku z rozszerzeniem .css, a następnie edycji kodu za pomocą zwykłego edytora, np. Notepad++ lub VS Code.
+<h1>7. Jak są tworzone i edytowane pliki arkuszy z użyciem specjalnego edytora CSS? </b><br>
+Tworzenie i edytowanie arkuszy w specjalnym edytorze CSS odbywa się w programach takich jak Adobe Dreamweaver czy Visual Studio Code z wtyczkami do CSS, które oferują podgląd na żywo i automatyczne podpowiedzi.
+<h1>8.Jakie rozszerzenie posiadają plik będący zewnętrznym arkuszem styli?</b><br>
+Plik będący zewnętrznym arkuszem stylów ma rozszerzenie .css.
+<h1>9.Jakie są zalety zewnętrznego arkusza styli( dwie – z użyciem wyliczenia?</b><br>
+Zalety zewnętrznego arkusza stylów:<br>
+
+<br>Oddzielenie struktury od stylu – HTML pozostaje czysty, a style są przechowywane osobno.
+<br>Łatwość w utrzymaniu – zmiany w jednym pliku CSS wpływają na wiele stron, co ułatwia zarządzanie wyglądem witryny.<br>
+<h1>10.Uwagi na temat pisania w CSS</h1><br>
+<ul type="disc">
+    <li>Znacznik LINK może znajdować się tylko i wyłącznie w nagłówku dokumentu. 
+(sekcja head )</li>
+    <li>można dołączyć dowolną liczbę
+zewnętrznych arkuszy stylów  - każdy jako osobny element &lt;link rel="Stylesheet" /&gt;.  
+ W przypadku konfliktów</li>
+    <li>W przypadku konfliktów
+, ważniejsze będą deklaracje z arkusza dołączonego później.</li>
+    <li>Zewnętrzny arkusz stylów jest on zwykłym plikiem tekstowym. Do tworzenia i 
+edytowania wystarczy zwykły edytor tekst</li>
+    <li>Można się posłużyć specjalnym edytorem CSS.</li>
+    <li>Należy jedynie pamiętać, że plik będący zewnętrznym arkuszem stylów musi mieć 
+rozszerzenie *.css</li>
+</ul>  
+</body>
+</html>
+
+<!--Fafara Z9_html -->

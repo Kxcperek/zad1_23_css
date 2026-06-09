@@ -1,0 +1,39 @@
+#pogrubienie_fafara {
+    font-size: 31px;
+    color: #8B60CE;
+    font-weight: bold;
+}
+
+#pochylona_fafara {
+    font-size: 36pt;
+    color: #27C25A;
+    font-style: italic;
+}
+
+#index_gorny_fafara {
+    font-size: 2.5cm;
+    color: #9F424A;
+    vertical-align: super;
+}
+
+#index_dolny_fafara {
+    font-size: 3.5cm;
+    color: rgb(34%, 66%, 88%);
+    vertical-align: sub;
+}
+
+#mono_fafara {
+    font-size: 41px;
+    color: #15BE6A;
+    font-family: monospace;
+}
+
+#powiekszenie_fafara {
+    color: #59D05C;
+    font-size: larger;
+}
+
+#pomniejszenie_fafara {
+    color: rgb(74%, 66%, 56%);
+    font-size: smaller;
+}

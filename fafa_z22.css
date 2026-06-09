@@ -1,0 +1,17 @@
+p {
+color:red;
+font-size:22pt;
+}
+
+p#gruby_fafara {
+color:green;
+font-size:17pt;
+font-weight:bold;
+}
+
+#dlawszystkich_fafara {
+color:yellow;
+font-family:Arial;
+font-size:10pt;
+}
+/* Kacper Fafara */ 
